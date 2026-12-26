@@ -1,0 +1,8 @@
+:root{
+--bg:#07170f;--bgr:7 23 15;--bg2:#10281b;--ink:#f1fff5;--mute:#a9c7b4;--line:#244936;
+--p:#1fc75c;--onp:#07170f;--a:#ffd84a;--ona:#07170f;--r:16px;
+--disp:'Saira Extra Condensed',Impact,sans-serif;--body:Saira,Arial,sans-serif;--dw:900;--ds:normal;--dc:uppercase;--dt:0;
+--h1:clamp(5.6rem,29vw,13rem);--h1b:clamp(2.9rem,13.4vw,6rem);--h1l:.82;--h2:clamp(2.7rem,6.6vw,4.8rem);--h1d:clamp(5.6rem,29vw,13rem);--h1bd:clamp(2.9rem,13.4vw,6rem);
+--pos:50% 12%;--posm:50% 12%;--foto:none;
+}
+.week,.day-tabs{--days:4}
